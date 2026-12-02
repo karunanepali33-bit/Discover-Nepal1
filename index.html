@@ -1,0 +1,455 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Discover Nepal</title>
+
+    <style>
+        
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f8f8f8;
+            color: #333;
+            text-align: center;
+        }
+
+        header {
+            background-color: #c00000;
+            color: white;
+            padding: 35px 15px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin: 0 0 10px;
+        }
+
+        header p {
+            margin: 0;
+        }
+
+        nav {
+            background-color: #003399;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px 12px;
+            display: inline-block;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 45px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #c00000;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        section p {
+            line-height: 1;
+        }
+
+        .home-image {
+            width: 100%;
+            max-width: 750px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin: 15px auto;
+        }
+
+        .intro {
+            background-color: white;
+            max-width: 100%;
+            padding: 40px 20px;
+        }
+
+        .intro p {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .card-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .box {
+            background-color: white;
+            width: 300px;
+            padding: 18px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .box:hover {
+            transform: translateY(-5px);
+        }
+
+        .box img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .box h3 {
+            color: #003399;
+            margin-top: 15px;
+        }
+
+        .box p {
+            font-size: 15px;
+        }
+
+        .clothing-image {
+            width: 100%;
+            max-width: 450px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        #mapSection {
+            max-width: 100%;
+            background-color: white;
+            padding: 45px 20px;
+        }
+
+        .map-content {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        #placeSelect {
+            padding: 12px;
+            width: 100%;
+            max-width: 400px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            margin: 15px auto;
+            font-size: 15px;
+        }
+
+        #placeInfo {
+            background-color: #f2f2f2;
+            padding: 15px;
+            border-radius: 8px;
+            max-width: 600px;
+            margin: 15px auto;
+        }
+
+        .map-button {
+            background-color: #c00000;
+            color: white;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+            margin: 8px;
+        }
+
+        .map-button:hover {
+            background-color: #003399;
+        }
+
+        footer {
+            background-color: #003399;
+            color: white;
+            padding: 25px;
+        }
+
+        @media screen and (max-width: 600px) {
+            header h1 {
+                font-size: 30px;
+            }
+
+            nav {
+                position: static;
+            }
+
+            nav a {
+                margin: 7px;
+            }
+
+            section {
+                padding: 30px 15px;
+            }
+
+            .home-image {
+                height: 230px;
+            }
+
+            .box {
+                width: 100%;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Discover Nepal</h1>
+        <p>Discover the beauty of Nepal's culture and traditions</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#festivals">Festivals</a>
+        <a href="#food">Food</a>
+        <a href="#clothes">Clothing</a>
+        <a href="#heritage">Heritage</a>
+        <a href="#mapSection">Explore Places</a>
+    </nav>
+    <section id="home">
+        <h2>Welcome to Nepal</h2>
+        <img class="home-image"
+            src="https://i.pinimg.com/736x/58/85/8a/58858a1118add8173b1ab6dc40d8c4c1.jpg"
+            alt="Nepal landscape">
+        <p>
+            Nepal is a beautiful country with rich culture,
+            traditions and a majestic history. It is famous
+            for its mountains, festivals, traditional food
+            and friendly communities.
+        </p>
+    </section>
+    <section class="intro">
+        <h2>About Nepali Culture</h2>
+        <p>
+            Nepali culture is made up of different traditions,
+            languages, religions and communities. People
+            celebrate many festivals and follow customs
+            that have been passed down through generations.
+        </p>
+    </section>
+    <section id="festivals">
+        <h2>Festivals and Traditions</h2>
+        <p>Discover some of the most popular festivals celebrated in Nepal.</p>
+        <div class="card-container">
+            <div class="box">
+                <img src="https://i.pinimg.com/736x/47/27/26/472726bfce3b7d705885bbd1dfd27a08.jpg"
+                    alt="Dashain festival">
+                <h3>Dashain</h3>
+                <p>
+                    Dashain is one of the biggest festivals
+                    celebrated in Nepal. Families come together
+                    and receive blessings from elders.
+                </p>
+            </div>
+            <div class="box">
+                <img src="https://i.pinimg.com/1200x/f4/17/c5/f417c5d3cbda295700d629798a07e7b9.jpg"
+                    alt="Tihar festival">
+                <h3>Tihar</h3>
+                <p>
+                    Tihar is known as the festival of lights.
+                    People decorate their houses with lights
+                    and colourful decorations.
+                </p>
+            </div>
+            <div class="box">
+                <img src="https://i.pinimg.com/236x/8b/f6/0e/8bf60ee2c2dabb0740978129f739e0c0.jpg"
+                    alt="Holi festival">
+                <h3>Holi</h3>
+                <p>
+                    Holi is the festival of colours.
+                    People celebrate by playing with colours
+                    and spending time with family and friends.
+                </p>
+            </div>
+        </div>
+    </section>
+    <section id="food">
+        <h2>Traditional Nepali Food</h2>
+        <p>Explore some delicious and popular Nepali dishes.</p>
+        <div class="card-container">
+            <div class="box">
+                <img src="https://i.pinimg.com/1200x/ef/34/fd/ef34fdff1bb12a698585d0d6521bd364.jpg"
+                    alt="Dal Bhat">
+                <h3>Dal Bhat</h3>
+                <p>
+                    Dal Bhat is a popular Nepali meal made
+                    with rice, lentil soup, vegetables and pickles.
+                </p>
+            </div>
+            <div class="box">
+                <img src="https://i.pinimg.com/736x/f4/2d/ad/f42dad1ee3a14815fdf3bddd8a09ead2.jpg"
+                    alt="Momo">
+                <h3>Momo</h3>
+                <p>
+                    Momo is a popular Nepali dumpling.
+                    It can be filled with vegetables or meat
+                    and is served with sauce.
+                </p>
+            </div>
+            <div class="box">
+                <img src="https://www.indobase.com/recipes/rec-images/sel-roti.jpg"
+                    alt="Sel Roti">
+                <h3>Sel Roti</h3>
+                <p>
+                    Sel Roti is a traditional rice bread
+                    commonly prepared during Nepali festivals.
+                </p>
+            </div>
+        </div>
+    </section>
+    <section id="clothes">
+        <h2>Traditional Clothing</h2>
+        <img class="clothing-image"
+            src="https://i.pinimg.com/736x/d4/3d/3e/d43d3e6f060d0f1f072ef7f8186b6cf2.jpg"
+            alt="Traditional Nepali clothing">
+        <p>
+            Traditional clothing is an important part of Nepali culture.
+            Daura Suruwal is a traditional outfit worn by men.
+            Gunyu Cholo is traditionally worn by women in some
+            Nepali communities.
+        </p>
+        <p>
+            Different communities have their own traditional
+            clothing and designs.
+        </p>
+    </section>
+    <section id="heritage">
+        <h2>Nepali Culture and Heritage</h2>
+        <p>Explore the history, architecture and natural beauty of Nepal.</p>
+        <div class="card-container">
+            <div class="box">
+                <img src="https://i.pinimg.com/736x/46/3a/26/463a26cb13d212d049993c14298d1abd.jpg"
+                    alt="Nepali historical place">
+                <h3>Historical Places</h3>
+                <p>
+                    Nepal has many historical temples,
+                    monuments and important cultural places.
+                </p>
+            </div>
+            <div class="box">
+                <img src="https://i.pinimg.com/1200x/e8/2b/0b/e82b0ba7c4152344306d1152ce4c22a2.jpg"
+                    alt="Nepali architecture">
+                <h3>Architecture</h3>
+                <p>
+                    Nepali architecture is famous for its
+                    beautiful temples and wooden carvings.
+                </p>
+            </div>
+            <div class="box">
+                <img src="https://i.pinimg.com/736x/05/da/ca/05daca01265d2efeb21814a362e87825.jpg"
+                    alt="Nepal mountains">
+                <h3>Natural Beauty</h3>
+                <p>
+                    Nepal is famous for its mountains,
+                    hills, rivers and beautiful landscapes.
+                </p>
+            </div>
+        </div>
+    </section>
+    
+<section id="mapSection">
+    <div class="map-content">
+
+        <h2>Explore Famous Places in Nepal</h2>
+
+        <p>
+            Choose a famous place in Nepal to learn more
+            and find directions.
+        </p>
+
+        <select id="placeSelect" onchange="showPlace()">
+
+            <option value="">Choose a place</option>
+            <option value="0">Pashupatinath Temple</option>
+            <option value="1">Swayambhunath Temple</option>
+            <option value="2">Boudhanath Stupa</option>
+            <option value="3">Kathmandu Durbar Square</option>
+            <option value="4">Patan Durbar Square</option>
+            <option value="5">Bhaktapur Durbar Square</option>
+            <option value="6">Pokhara</option>
+            <option value="7">Lumbini</option>
+
+        </select>
+
+        <p id="placeInfo">
+            Select a place to explore.
+        </p>
+
+        <button class="map-button" onclick="getDirections()">
+            Get Directions
+        </button>
+
+    </div>
+</section>
+
+    <footer>
+        <h3>Discover Nepal</h3>
+        <p>Explore the beauty of Nepali culture and traditions.</p>
+        <p>Created as a student project.</p>
+    </footer>
+<script>
+    
+var places = [
+    "Pashupatinath Temple",
+    "Swayambhunath Temple",
+    "Boudhanath Stupa",
+    "Kathmandu Durbar Square",
+    "Patan Durbar Square",
+    "Bhaktapur Durbar Square",
+    "Pokhara",
+    "Lumbini"
+];
+
+function showPlace() {
+
+    var number = document.getElementById("placeSelect").value;
+
+    if (number == "") {
+        document.getElementById("placeInfo").innerHTML =
+            "Please select a place.";
+    }
+    else {
+        var place = places[number];
+
+        document.getElementById("placeInfo").innerHTML =
+            "You selected: " + place;
+    }
+}
+
+function getDirections() {
+
+    var number = document.getElementById("placeSelect").value;
+
+    if (number == "") {
+        alert("Please select a place first!");
+    }
+    else {
+        var place = places[number];
+
+        var url = "https://www.google.com/maps/search/?api=1&query="
+            + encodeURIComponent(place + ", Nepal");
+
+        window.open(url, "_blank");
+    }
+}
+
+</script>
+</body>
+</html>
